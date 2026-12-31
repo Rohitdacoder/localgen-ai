@@ -1,0 +1,39 @@
+﻿# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+
+# Generated AI media
+outputs/
+output/
+generated/
+*.mp4
+*.webm
+
+# AI models and checkpoints
+*.safetensors
+*.ckpt
+*.gguf
+*.pt
+*.pth
+*.onnx
+
+# Local configuration
+.DS_Store
+Thumbs.db
+
+gateway/data/history.json

@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    background-color: #07080c;
+    background-image:
+      radial-gradient(60% 45% at 18% 0%, rgba(99, 102, 241, 0.12), transparent 70%),
+      radial-gradient(50% 40% at 88% 8%, rgba(34, 211, 238, 0.08), transparent 70%);
+    background-attachment: fixed;
+    color: #f1f5f9;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(148, 163, 184, 0.2) transparent;
+  }
+}
+
+@layer components {
+  .studio-panel {
+    @apply rounded-2xl border border-line-subtle bg-surface/90 backdrop-blur-xl shadow-panel;
+  }
+
+  .studio-card-hover {
+    @apply transition-all duration-200 hover:border-line-strong hover:bg-surface-elevated/90;
+  }
+
+  .studio-input {
+    @apply w-full rounded-xl border border-line-subtle bg-canvas/70 px-3.5 py-2.5 text-sm text-slate-100 placeholder-slate-500 outline-none transition focus:border-indigo-400/50 focus:ring-2 focus:ring-indigo-500/20;
+  }
+}
